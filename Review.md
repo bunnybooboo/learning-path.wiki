@@ -1,5 +1,7 @@
 ## Review Images
 
+[[images/headshot.png]]
+
 ### Screenshot from 2018-01-04 09-56-13.png 
 [[images/#<Rugged::Commit:0x000007639df69b38>/Screenshot from 2018-01-04 09-56-13.png]]
 
