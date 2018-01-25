@@ -1,0 +1,3 @@
+[submodule "learning-path.wiki"]
+	path = learning-path.wiki
+	url = git@github.com:bunnybooboo/learning-path.wiki.git
